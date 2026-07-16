@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos • 3º Ano 2026</title>
+    <div class="rain"></div>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+
+            background: url("silenthill.jpg") center center/cover no-repeat fixed;
+
+            display: flex;
+            flex-direction: column;
+        }
+
+        body::before{
+            content: "";
+            position: fixed;
+            inset: 0;
+
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+
+            background: rgba(255,255,255,0.15); /* controla a transparência */
+
+            z-index: -1;
+}
+
+        header{
+            text-align:center;
+            padding:60px 20px 40px;
+        }
+
+        header h1{
+            font-size:2.2rem;
+            margin-bottom:10px;
+        }
+
+        header p{
+            color:#666;
+        }
+
+        main{
+            width:min(1000px,90%);
+            margin:auto;
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+            padding-bottom:50px;
+        }
+
+        .card{
+            background:black;
+            border-radius:15px;
+            padding:25px;
+            text-decoration:none;
+            color:inherit;
+            box-shadow:0 5px 15px rgba(0,0,0,.08);
+            transition:.25s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+            box-shadow:0 10px 25px #ff2d2d;
+        }
+
+        .card h2{
+            font-size:1.2rem;
+            margin-bottom:10px;
+            color: white;
+        }
+
+        .card p{
+            color:#666;
+            line-height:1.5;
+        }
+
+        footer{
+            text-align:center;
+            color:#777;
+            padding:30px;
+            font-size:.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Projetos • 3º Ano 2026</h1>
+    <p>Repositório de atividades desenvolvidas durante o terceiro ano.</p>
+</header>
+
+<main>
+
+    <a href="LINK_DO_PROJETO_1" class="card">
+        <h2>Projeto 01</h2>
+        <p>Descrição breve do trabalho.</p>
+    </a>
+
+    <a href="LINK_DO_PROJETO_2" class="card">
+        <h2>Projeto 02</h2>
+        <p>Descrição breve do trabalho.</p>
+    </a>
+
+    <a href="LINK_DO_PROJETO_3" class="card">
+        <h2>Projeto 03</h2>
+        <p>Descrição breve do trabalho.</p>
+    </a>
+
+    <a href="LINK_DO_PROJETO_4" class="card">
+        <h2>Projeto 04</h2>
+        <p>Descrição breve do trabalho.</p>
+    </a>
+
+    <a href="LINK_DO_PROJETO_5" class="card">
+        <h2>Projeto 05</h2>
+        <p>Descrição breve do trabalho.</p>
+    </a>
+
+    <a href="LINK_DO_PROJETO_6" class="card">
+        <h2>Projeto 06</h2>
+        <p>Descrição breve do trabalho.</p>
+    </a>
+
+</main>
+
+<footer>
+    © 2026 • Eduardo Soares Dure
+</footer>
+
+</body>
+</html>
